@@ -91,6 +91,6 @@
   <g filter="url(#shadow)">
     <rect x="56" y="60" width="1088" height="200" rx="18" class="card"/>
     <text x="96" y="135" class="title">Dublin Weather</text>
-    <text x="96" y="195" class="sub">Dublin: ☀️  +47°F | Wind ↘4mph • Updated 2026-12-02 15:22 UTC</text>
+    <text x="96" y="195" class="sub">Dublin: 🌤️  +39°F | Wind ←2mph • Updated 2026-12-03 08:43 UTC</text>
   </g>
 </svg>
