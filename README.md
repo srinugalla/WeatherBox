@@ -4,6 +4,7 @@
 <img src="assets/dublin-weather.svg" width="100%" alt="Dublin weather banner" />
 
 ### Dublin weather (last 10 days)
+- 2026-12-26 22:33 UTC — Dublin: ☀️  +40°F | Wind →15mph
 - 2026-12-26 13:58 UTC — Dublin: 🌦️  +44°F | Wind →16mph
 - 2026-12-25 23:15 UTC — Dublin: 🌦️  +56°F | Wind ↗14mph
 - 2026-12-25 14:32 UTC — Dublin: ☁️  +57°F | Wind ↗16mph
